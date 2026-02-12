@@ -1,0 +1,350 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.17,0:00:03.87,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:03.87,0:00:05.47,Default,,0,0,0,,♪ ROAR ♪
+Dialogue: 0,0:00:05.47,0:00:07.47,Default,,0,0,0,,♪ THERE'S A LIGHT\N        IN THE DISTANCE ♪
+Dialogue: 0,0:00:07.48,0:00:10.11,Default,,0,0,0,,♪ SEE THEM COMING CLOSER ♪
+Dialogue: 0,0:00:10.11,0:00:12.71,Default,,0,0,0,,♪ WITH THE FORCE OF AGES ♪
+Dialogue: 0,0:00:12.71,0:00:15.31,Default,,0,0,0,,♪ CENTURIES GONE BY ♪
+Dialogue: 0,0:00:15.32,0:00:17.92,Default,,0,0,0,,♪ PROTECTORS OF THE RIGHT ♪
+Dialogue: 0,0:00:17.92,0:00:20.72,Default,,0,0,0,,♪ DEFENDERS SWORN TO FIGHT ♪
+Dialogue: 0,0:00:20.72,0:00:23.32,Default,,0,0,0,,♪ DINO RANGERS ROAR ♪
+Dialogue: 0,0:00:23.32,0:00:25.65,Default,,0,0,0,,♪ POWER RANGERS SCORE ♪
+Dialogue: 0,0:00:25.66,0:00:28.26,Default,,0,0,0,,♪ SAVE US\N     FROM THESE EVIL FORCES ♪
+Dialogue: 0,0:00:28.26,0:00:30.49,Default,,0,0,0,,♪ POWER RANGERS\N          DINO THUNDER ♪
+Dialogue: 0,0:00:30.50,0:00:35.44,Default,,0,0,0,,♪ VICTORY IS OURS\N          FOREVERMORE ♪
+Dialogue: 0,0:00:35.44,0:00:37.51,Default,,0,0,0,,♪ PROTECTORS OF THE RIGHT ♪
+Dialogue: 0,0:00:37.51,0:00:40.64,Default,,0,0,0,,♪ DEFENDERS SWORN TO FIGHT ♪
+Dialogue: 0,0:00:40.64,0:00:43.71,Default,,0,0,0,,♪ DINO RANGERS ROAR ♪
+Dialogue: 0,0:00:43.71,0:00:45.88,Default,,0,0,0,,♪ POWER RANGERS SCORE ♪
+Dialogue: 0,0:00:45.88,0:00:49.28,Default,,0,0,0,,♪ SAVE US\N     FROM THESE EVIL FORCES ♪
+Dialogue: 0,0:00:49.28,0:00:51.45,Default,,0,0,0,,♪ POWER RANGERS\N          DINO THUNDER ♪
+Dialogue: 0,0:00:51.45,0:00:52.98,Default,,0,0,0,,♪ DINO RANGERS WIN ♪
+Dialogue: 0,0:00:52.99,0:00:55.43,Default,,0,0,0,,♪ POWER FROM WITHIN ♪
+Dialogue: 0,0:00:55.42,0:00:58.15,Default,,0,0,0,,♪ VICTORY IS OURS\N          FOREVERMORE ♪
+Dialogue: 0,0:00:58.16,0:01:00.56,Default,,0,0,0,,♪ POWER RANGERS\N          DINO THUNDER ♪
+Dialogue: 0,0:01:02.06,0:01:04.93,Default,,0,0,0,,LAST TIME ON "POWER RANGERS:\N         DINO THUNDER"...
+Dialogue: 0,0:01:04.93,0:01:07.36,Default,,0,0,0,,WILL YOU BE ABLE TO SUPPLY IT\N      WITH ENOUGH POWER?
+Dialogue: 0,0:01:07.37,0:01:09.30,Default,,0,0,0,,ONCE I GET THE DINO GEMS,\N                I WILL.
+Dialogue: 0,0:01:11.57,0:01:13.67,Default,,0,0,0,,I'LL MISS YOU, ELSA.
+Dialogue: 0,0:01:13.67,0:01:15.87,Default,,0,0,0,,IT'S ELSA.
+Dialogue: 0,0:01:15.88,0:01:18.21,Default,,0,0,0,,THAT'S WHAT THE CREATURE\N            CALLED ME -- ELSA.
+Dialogue: 0,0:01:18.21,0:01:20.28,Default,,0,0,0,,WE HAVE TO FIND THE IDENTITY\N       OF THE POWER RANGERS
+Dialogue: 0,0:01:20.28,0:01:22.15,Default,,0,0,0,,AND, LIKE, FAST.
+Dialogue: 0,0:01:22.15,0:01:23.62,Default,,0,0,0,,RELEASE MY FATHER.\N     I'LL GET YOU WHAT YOU WANT.
+Dialogue: 0,0:01:23.62,0:01:25.79,Default,,0,0,0,,YOU WANT TO GET ONTO THAT\N ISLAND. MESOGOG WANTS THE GEMS.
+Dialogue: 0,0:01:25.79,0:01:28.36,Default,,0,0,0,,IF I HAND THEM TO HIM,\N  I CAN OPEN THE PORTAL FOR YOU.
+Dialogue: 0,0:01:30.02,0:01:31.89,Default,,0,0,0,,Dr. O.: WHAT ABOUT MESOGOG?
+Dialogue: 0,0:01:31.89,0:01:34.16,Default,,0,0,0,,Trent: I DON'T THINK\N     HE MADE IT.
+Dialogue: 0,0:01:34.16,0:01:35.33,Default,,0,0,0,,WE STILL HAVE ZELTRAX\N               TO DEAL WITH.
+Dialogue: 0,0:01:37.47,0:01:39.70,Default,,0,0,0,,WHAT HAPPENED?
+Dialogue: 0,0:01:39.70,0:01:41.47,Default,,0,0,0,,Ethan: IT'S TRASHED.
+Dialogue: 0,0:01:41.47,0:01:43.47,Default,,0,0,0,,ELSA.
+Dialogue: 0,0:01:43.47,0:01:45.37,Default,,0,0,0,,WHAT'S THIS?
+Dialogue: 0,0:01:45.37,0:01:49.77,Default,,0,0,0,,IT'S LIKE A BLACK BOX.\NI KEEP A SECURITY CAMERA IN IT.
+Dialogue: 0,0:01:49.78,0:01:51.45,Default,,0,0,0,,LET'S TAKE A LOOK.
+Dialogue: 0,0:01:51.45,0:01:53.15,Default,,0,0,0,,Ethan: ZELTRAX.
+Dialogue: 0,0:01:53.15,0:01:55.98,Default,,0,0,0,,THIS IS ALL MY FAULT.\N        I SHOULD'VE STOPPED HIM.
+Dialogue: 0,0:01:55.98,0:01:58.11,Default,,0,0,0,,DON'T BLAME YOURSELF FOR WHAT\N  YOU DID WHEN YOU WERE HIM.
+Dialogue: 0,0:01:58.12,0:02:00.22,Default,,0,0,0,,TRENT IS RIGHT, ANTON.\N    THIS IS ABOUT ME AND SMITTY.
+Dialogue: 0,0:02:00.22,0:02:02.22,Default,,0,0,0,,IT HAD NOTHING TO DO\N                  WITH YOU.
+Dialogue: 0,0:02:02.22,0:02:04.05,Default,,0,0,0,,BUT IF THERE WERE\N          NO MESOGOG --
+Dialogue: 0,0:02:04.06,0:02:06.43,Default,,0,0,0,,WE CAN'T GO BACK AND CHANGE\N           WHAT'S HAPPENED.
+Dialogue: 0,0:02:06.43,0:02:09.23,Default,,0,0,0,,MESOGOG IS GONE. WE SHOULD\N         BE THANKFUL FOR THAT.
+Dialogue: 0,0:02:09.23,0:02:12.16,Default,,0,0,0,,SO WHAT NOW? I GUESS WE DON'T\NHANG UP OUR MORPHERS JUST YET.
+Dialogue: 0,0:02:12.17,0:02:13.27,Default,,0,0,0,,NO.
+Dialogue: 0,0:02:13.27,0:02:15.77,Default,,0,0,0,,ZELTRAX. SMITTY, PLEASE.
+Dialogue: 0,0:02:15.77,0:02:17.07,Default,,0,0,0,,MESOGOG IS GONE!
+Dialogue: 0,0:02:17.07,0:02:20.64,Default,,0,0,0,,I'M SURE I COULD TALK\N    TO DR. OLIVER.
+Dialogue: 0,0:02:20.64,0:02:22.81,Default,,0,0,0,,TALK?\N          I'M THROUGH WITH TALK.
+Dialogue: 0,0:02:22.81,0:02:24.31,Default,,0,0,0,,WITH MY NEW ZELZORD,
+Dialogue: 0,0:02:24.31,0:02:27.68,Default,,0,0,0,,YOU'LL SEE THAT ACTION\N       SPEAKS LOUDER THAN WORDS.
+Dialogue: 0,0:02:27.68,0:02:29.78,Default,,0,0,0,,HAVEN'T YOU LEARNED\NTHAT REVENGE IS NOT THE ANSWER?
+Dialogue: 0,0:02:29.78,0:02:31.38,Default,,0,0,0,,AFTER MY BANISHMENT,
+Dialogue: 0,0:02:31.39,0:02:33.42,Default,,0,0,0,,I HAD PLENTY OF TIME\N              TO THINK ABOUT IT
+Dialogue: 0,0:02:33.42,0:02:35.79,Default,,0,0,0,,AS I CONSTRUCTED\N  THE ULTIMATE FIGHTING MACHINE.
+Dialogue: 0,0:02:35.79,0:02:37.96,Default,,0,0,0,,YOU CAN'T DEFEAT\N  THE POWER RANGERS!
+Dialogue: 0,0:02:37.96,0:02:41.30,Default,,0,0,0,,YOU SAW WHAT THEIR NEW WEAPON\N    DID TO MESOGOG'S LAB.
+Dialogue: 0,0:02:41.30,0:02:43.73,Default,,0,0,0,,I HAVE SOMETHING\N              MESOGOG DIDN'T.
+Dialogue: 0,0:02:43.73,0:02:46.90,Default,,0,0,0,,AN INNOCENT BYSTANDER.\N              HEH HEH HEH HEH!
+Dialogue: 0,0:02:46.90,0:02:48.77,Default,,0,0,0,,OKAY, I'M HERE.
+Dialogue: 0,0:02:48.77,0:02:50.30,Default,,0,0,0,,WHAT DO YOU WANT?
+Dialogue: 0,0:02:50.30,0:02:52.13,Default,,0,0,0,,HEY. [ Chuckles ]
+Dialogue: 0,0:02:52.14,0:02:54.14,Default,,0,0,0,,WHAT? YOU WOULD HAVE\N                BAD HAIR, TOO,
+Dialogue: 0,0:02:54.14,0:02:56.24,Default,,0,0,0,,IF YOU'D BEEN PULLING IT OUT\N               ALL DAY,
+Dialogue: 0,0:02:56.24,0:02:58.24,Default,,0,0,0,,THINKING ABOUT THE STUPID\N             POWER RANGERS.
+Dialogue: 0,0:02:58.25,0:03:00.85,Default,,0,0,0,,WELL, WORRY NO MORE. YOU'RE NOT\NGONNA LOSE ANOTHER LOCK OF HAIR
+Dialogue: 0,0:03:00.85,0:03:04.12,Default,,0,0,0,,AFTER YOU SEE...THIS.\NBUT FIRST, WE GOTTA TALK.
+Dialogue: 0,0:03:04.12,0:03:08.19,Default,,0,0,0,,I GOT SOMETHING KINDA SERIOUS\N   THAT I WANT TO ASK YOU.
+Dialogue: 0,0:03:08.19,0:03:11.02,Default,,0,0,0,,THANKS FOR SAVING MY PLACE.
+Dialogue: 0,0:03:17.57,0:03:20.60,Default,,0,0,0,,Girl: CHECK THAT OUT.
+Dialogue: 0,0:03:25.84,0:03:28.27,Default,,0,0,0,,RUN!\N                       AAH!
+Dialogue: 0,0:03:30.94,0:03:33.51,Default,,0,0,0,,COME AND FACE ME,\N          POWER RANGERS.
+Dialogue: 0,0:03:37.82,0:03:39.82,Default,,0,0,0,,DR. O.,\N         I FOUND ZELTRAX,
+Dialogue: 0,0:03:39.82,0:03:42.09,Default,,0,0,0,,AND I DON'T THINK HE'S HERE\N     FOR THE DOUBLE FEATURE.
+Dialogue: 0,0:03:42.09,0:03:44.46,Default,,0,0,0,,Dr. O.: RANGER UP.\N           WE'LL MEET YOU THERE.
+Dialogue: 0,0:03:44.46,0:03:46.13,Default,,0,0,0,,GOT IT.
+Dialogue: 0,0:03:46.13,0:03:48.33,Default,,0,0,0,,DINO THUNDER, POWER UP!
+Dialogue: 0,0:03:51.53,0:03:53.50,Default,,0,0,0,,CHECK OUT HIS ZORD!\N              WHOA!
+Dialogue: 0,0:03:53.50,0:03:56.03,Default,,0,0,0,,POWER RANGERS,\N                 SURRENDER...
+Dialogue: 0,0:03:56.04,0:03:59.64,Default,,0,0,0,,OR MY MOST PRECIOUS CARGO\N           WILL BE DESTROYED.
+Dialogue: 0,0:03:59.64,0:04:02.31,Default,,0,0,0,,I BET HE'S GOT ELSA\N      IN THERE!
+Dialogue: 0,0:04:02.31,0:04:04.58,Default,,0,0,0,,CORRECT. I WANTED HER\N            TO SEE YOUR DEMISE.
+Dialogue: 0,0:04:04.58,0:04:06.95,Default,,0,0,0,,TRIPTOIDS!
+Dialogue: 0,0:04:13.39,0:04:15.46,Default,,0,0,0,,NOW IT GETS INTERESTING.
+Dialogue: 0,0:04:24.27,0:04:26.57,Default,,0,0,0,,THIS HAS GONE FAR ENOUGH!
+Dialogue: 0,0:04:26.57,0:04:29.44,Default,,0,0,0,,TRENT, CAN YOU HANDLE\N          THE TRIPTOIDS?
+Dialogue: 0,0:04:29.44,0:04:31.31,Default,,0,0,0,,NOT A PROBLEM!
+Dialogue: 0,0:04:36.44,0:04:38.51,Default,,0,0,0,,YOU GUYS CALL THE ZORDS.
+Dialogue: 0,0:04:38.51,0:04:41.34,Default,,0,0,0,,I'M GONNA GET ELSA.
+Dialogue: 0,0:04:41.35,0:04:43.15,Default,,0,0,0,,YOU GOT IT!
+Dialogue: 0,0:04:43.15,0:04:45.88,Default,,0,0,0,,DINO ZORDS!
+Dialogue: 0,0:05:00.20,0:05:01.70,Default,,0,0,0,,I'M IN!
+Dialogue: 0,0:05:01.70,0:05:03.77,Default,,0,0,0,,WE GOT YOUR BACK!
+Dialogue: 0,0:05:03.77,0:05:05.00,Default,,0,0,0,,ELSA!
+Dialogue: 0,0:05:05.01,0:05:07.64,Default,,0,0,0,,TOMMY! I'M IN HERE!
+Dialogue: 0,0:05:07.64,0:05:09.61,Default,,0,0,0,,HANG ON!
+Dialogue: 0,0:05:12.38,0:05:14.21,Default,,0,0,0,,Elsa: TOMMY!\N               HOLD ON!
+Dialogue: 0,0:05:27.09,0:05:28.79,Default,,0,0,0,,I'M GONNA HELP DR. O.!
+Dialogue: 0,0:05:28.80,0:05:31.03,Default,,0,0,0,,KIRA!
+Dialogue: 0,0:05:33.43,0:05:35.76,Default,,0,0,0,,DR. O.!
+Dialogue: 0,0:05:45.45,0:05:48.29,Default,,0,0,0,,ETHAN! CAN YOU HANDLE\N                THE MESODON?
+Dialogue: 0,0:05:48.28,0:05:50.21,Default,,0,0,0,,THOUGHT YOU'D NEVER ASK.
+Dialogue: 0,0:05:52.29,0:05:54.22,Default,,0,0,0,,Ethan: MESODON MEGAZORD!
+Dialogue: 0,0:06:02.76,0:06:04.46,Default,,0,0,0,,HUH?
+Dialogue: 0,0:06:07.97,0:06:09.50,Default,,0,0,0,,ELSA!
+Dialogue: 0,0:06:09.50,0:06:11.33,Default,,0,0,0,,TOMMY!
+Dialogue: 0,0:06:11.34,0:06:13.34,Default,,0,0,0,,I'LL BE RIGHT THERE.
+Dialogue: 0,0:06:13.34,0:06:14.84,Default,,0,0,0,,NO, HE WON'T!
+Dialogue: 0,0:06:29.19,0:06:31.19,Default,,0,0,0,,DR. O.!\N              Elsa: TOMMY!
+Dialogue: 0,0:06:31.19,0:06:35.19,Default,,0,0,0,,MAXIMUM POWER!
+Dialogue: 0,0:06:35.20,0:06:37.27,Default,,0,0,0,,YOU AND ME, TOMMY.
+Dialogue: 0,0:06:37.26,0:06:41.13,Default,,0,0,0,,KIRA, GET ELSA!
+Dialogue: 0,0:06:41.13,0:06:42.53,Default,,0,0,0,,I GOTCHA!
+Dialogue: 0,0:06:48.51,0:06:49.91,Default,,0,0,0,,HEY, FREAK!
+Dialogue: 0,0:06:52.11,0:06:55.85,Default,,0,0,0,,GUYS! I GOT HER!\N  WE'RE COMING OUT!
+Dialogue: 0,0:06:55.85,0:06:57.58,Default,,0,0,0,,GO, KIRA!
+Dialogue: 0,0:06:57.58,0:07:00.51,Default,,0,0,0,,LET'S GO!
+Dialogue: 0,0:07:00.52,0:07:03.39,Default,,0,0,0,,YOU'RE NOT GOING ANYWHERE!
+Dialogue: 0,0:07:07.36,0:07:09.43,Default,,0,0,0,,WHAT'S GOING ON?\N                      NO IDEA!
+Dialogue: 0,0:07:12.97,0:07:16.27,Default,,0,0,0,,WE'VE GOTTA GET THEM\N        OUT OF THERE NOW!
+Dialogue: 0,0:07:26.51,0:07:29.14,Default,,0,0,0,,HOLD ON!\N     ETHAN, I'VE GOT AN IDEA!
+Dialogue: 0,0:07:35.42,0:07:38.39,Default,,0,0,0,,WHAT?\N           THE GUYS!
+Dialogue: 0,0:07:38.39,0:07:39.79,Default,,0,0,0,,LET'S GO!
+Dialogue: 0,0:07:41.70,0:07:43.93,Default,,0,0,0,,YOU'RE SAFE NOW!
+Dialogue: 0,0:07:43.93,0:07:46.33,Default,,0,0,0,,YOU MADE IT!
+Dialogue: 0,0:07:54.01,0:07:57.65,Default,,0,0,0,,SMITTY! STOP!
+Dialogue: 0,0:07:57.64,0:07:59.77,Default,,0,0,0,,SMITTY'S GONE!
+Dialogue: 0,0:08:07.32,0:08:08.82,Default,,0,0,0,,GOTTA GET OUT OF HERE!
+Dialogue: 0,0:08:10.39,0:08:12.49,Default,,0,0,0,,ALL RIGHT!\N    YOU OKAY?
+Dialogue: 0,0:08:15.70,0:08:18.50,Default,,0,0,0,,YOU DIDN'T THINK I'D LET YOU\N     GO THAT EASILY, DID YOU?
+Dialogue: 0,0:08:18.50,0:08:20.27,Default,,0,0,0,,Trent: ELSA,\N                COME WITH ME!
+Dialogue: 0,0:08:20.27,0:08:22.54,Default,,0,0,0,,YOU'RE GOING DOWN, TOMMY!
+Dialogue: 0,0:08:22.54,0:08:24.81,Default,,0,0,0,,YOU WITH ME, KIRA?\N                       OH, YEAH!
+Dialogue: 0,0:08:46.26,0:08:48.03,Default,,0,0,0,,CONNER...
+Dialogue: 0,0:08:48.03,0:08:50.60,Default,,0,0,0,,YOU'RE GONNA NEED\N          ALL THE ZORDS.
+Dialogue: 0,0:08:50.60,0:08:51.67,Default,,0,0,0,,RIGHT.
+Dialogue: 0,0:08:54.47,0:08:56.54,Default,,0,0,0,,DINO ZORDS, FULL POWER!
+Dialogue: 0,0:09:07.88,0:09:10.45,Default,,0,0,0,,WE DID IT! YEAH!
+Dialogue: 0,0:09:13.09,0:09:14.42,Default,,0,0,0,,NO WAY!\N     AGAIN?
+Dialogue: 0,0:09:17.16,0:09:19.39,Default,,0,0,0,,YOU'VE GOTTA SACRIFICE\N                 THE ZORDS!
+Dialogue: 0,0:09:19.39,0:09:20.89,Default,,0,0,0,,WE CAN'T!
+Dialogue: 0,0:09:20.89,0:09:22.19,Default,,0,0,0,,NO, DR. OLIVER!
+Dialogue: 0,0:09:24.33,0:09:26.10,Default,,0,0,0,,YOU'VE GOT TO!\N              IT'S THE ONLY WAY.
+Dialogue: 0,0:09:26.10,0:09:27.80,Default,,0,0,0,,ALL RIGHT.
+Dialogue: 0,0:09:31.40,0:09:34.37,Default,,0,0,0,,ENGAGE AUTO-DESTRUCT!\N    I'M TRYING!
+Dialogue: 0,0:09:37.21,0:09:38.74,Default,,0,0,0,,GOODBYE, OLD FRIENDS.
+Dialogue: 0,0:09:38.75,0:09:41.22,Default,,0,0,0,,GET OUT OF THERE.
+Dialogue: 0,0:09:50.99,0:09:52.36,Default,,0,0,0,,GUYS!
+Dialogue: 0,0:09:52.36,0:09:54.29,Default,,0,0,0,,NO!
+Dialogue: 0,0:10:01.03,0:10:04.00,Default,,0,0,0,,WHERE ARE THEY?
+Dialogue: 0,0:10:05.61,0:10:06.81,Default,,0,0,0,,ETHAN?
+Dialogue: 0,0:10:08.68,0:10:09.91,Default,,0,0,0,,CONNER!
+Dialogue: 0,0:10:12.08,0:10:13.81,Default,,0,0,0,,THAT WAS IMPRESSIVE!
+Dialogue: 0,0:10:13.81,0:10:16.98,Default,,0,0,0,,BUT THE ZORDS --
+Dialogue: 0,0:10:16.98,0:10:18.98,Default,,0,0,0,,THEY'RE DESTROYED.
+Dialogue: 0,0:10:18.99,0:10:20.99,Default,,0,0,0,,IT WAS THE ONLY WAY.
+Dialogue: 0,0:10:20.99,0:10:23.06,Default,,0,0,0,,YOU GUYS DID\N             WHAT YOU HAD TO DO.
+Dialogue: 0,0:10:23.06,0:10:25.86,Default,,0,0,0,,IT'S TRUE. NOTHING ELSE\N      WOULD'VE STOPPED HIM.
+Dialogue: 0,0:10:25.86,0:10:28.29,Default,,0,0,0,,SO THAT'S IT THEN.\N IT CAN'T JUST BE OVER.
+Dialogue: 0,0:10:28.29,0:10:31.29,Default,,0,0,0,,Mesogog: OF COURSE\N          IT'S NOT OVER!
+Dialogue: 0,0:10:38.97,0:10:40.84,Default,,0,0,0,,WHY DO THEY ALWAYS\N COME BACK FOR MORE?
+Dialogue: 0,0:10:40.84,0:10:43.04,Default,,0,0,0,,YOU DESTROYED MY PLANS
+Dialogue: 0,0:10:43.04,0:10:45.04,Default,,0,0,0,,OF CREATING\N         A PERFECT WORLD.
+Dialogue: 0,0:10:45.04,0:10:46.71,Default,,0,0,0,,HOWEVER...
+Dialogue: 0,0:10:46.71,0:10:50.65,Default,,0,0,0,,I WAS ABLE TO ABSORB\N      ENOUGH DINO GEM ENERGY
+Dialogue: 0,0:10:50.65,0:10:55.65,Default,,0,0,0,,TO COMPLETE\N       MY TRANSFIGURATION.
+Dialogue: 0,0:10:55.66,0:10:58.29,Default,,0,0,0,,WITNESS THE FACE OF...
+Dialogue: 0,0:10:58.29,0:11:00.02,Default,,0,0,0,,YOUR FINAL BATTLE.
+Dialogue: 0,0:11:22.92,0:11:25.82,Default,,0,0,0,,HEH HEH HEH HEH!
+Dialogue: 0,0:11:25.82,0:11:27.95,Default,,0,0,0,,YOU BETTER STEP ASIDE,\N         ELSA.
+Dialogue: 0,0:11:31.89,0:11:33.59,Default,,0,0,0,,HUH?\NOH!
+Dialogue: 0,0:11:33.59,0:11:35.22,Default,,0,0,0,,YOU GUYS READY\N FOR ONE MORE BATTLE?
+Dialogue: 0,0:11:35.23,0:11:36.73,Default,,0,0,0,,OH, YEAH.
+Dialogue: 0,0:11:36.73,0:11:38.60,Default,,0,0,0,,READY!
+Dialogue: 0,0:11:38.60,0:11:40.73,Default,,0,0,0,,READY!\N    READY!             READY!
+Dialogue: 0,0:11:42.40,0:11:44.57,Default,,0,0,0,,DINO THUNDER, POWER UP!
+Dialogue: 0,0:11:44.57,0:11:47.47,Default,,0,0,0,,WHITE RANGER, DINO POWER!
+Dialogue: 0,0:11:51.68,0:11:53.55,Default,,0,0,0,,TYRANNO POWER!
+Dialogue: 0,0:11:53.55,0:11:55.95,Default,,0,0,0,,TRICERA POWER!
+Dialogue: 0,0:11:55.95,0:11:57.65,Default,,0,0,0,,PTERA POWER!
+Dialogue: 0,0:11:57.65,0:12:00.45,Default,,0,0,0,,BRACHIO POWER!
+Dialogue: 0,0:12:00.45,0:12:02.32,Default,,0,0,0,,DRAGO POWER!
+Dialogue: 0,0:12:02.32,0:12:05.65,Default,,0,0,0,,DINO RANGERS!
+Dialogue: 0,0:12:07.99,0:12:10.22,Default,,0,0,0,,THIS IS IT!
+Dialogue: 0,0:12:35.65,0:12:38.05,Default,,0,0,0,,I'VE GOT HIM!
+Dialogue: 0,0:12:39.56,0:12:41.06,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:13:02.98,0:13:04.78,Default,,0,0,0,,Kira: DR. O.!
+Dialogue: 0,0:13:04.78,0:13:07.58,Default,,0,0,0,,HEH HEH HEH HEH!
+Dialogue: 0,0:13:07.59,0:13:08.89,Default,,0,0,0,,HEY!
+Dialogue: 0,0:13:08.89,0:13:10.29,Default,,0,0,0,,BACK OFF!
+Dialogue: 0,0:13:21.73,0:13:24.26,Default,,0,0,0,,MY TURN!
+Dialogue: 0,0:13:35.98,0:13:37.38,Default,,0,0,0,,HOVERCRAFT CYCLE!
+Dialogue: 0,0:13:40.25,0:13:42.18,Default,,0,0,0,,WHOO-HA!
+Dialogue: 0,0:13:47.49,0:13:49.02,Default,,0,0,0,,DEVIN, OVER THERE!
+Dialogue: 0,0:13:49.03,0:13:52.60,Default,,0,0,0,,OVER HERE, MESO-MESS!
+Dialogue: 0,0:13:52.60,0:13:54.60,Default,,0,0,0,,TRIASSIC RANGER!
+Dialogue: 0,0:13:58.44,0:14:00.47,Default,,0,0,0,,BATTLYZED MODE!
+Dialogue: 0,0:14:02.64,0:14:04.57,Default,,0,0,0,,ENGAGE!
+Dialogue: 0,0:14:06.75,0:14:08.85,Default,,0,0,0,,SUPER FIRE POWER!
+Dialogue: 0,0:14:11.12,0:14:13.85,Default,,0,0,0,,CANNONS, BATTLE BLAST!
+Dialogue: 0,0:14:30.57,0:14:32.17,Default,,0,0,0,,YOU DID IT, CONNER!
+Dialogue: 0,0:14:32.17,0:14:34.17,Default,,0,0,0,,YEAH, THANKS.
+Dialogue: 0,0:14:34.17,0:14:35.74,Default,,0,0,0,,HUH?
+Dialogue: 0,0:14:35.74,0:14:38.88,Default,,0,0,0,,HEH HEH HEH HEH!
+Dialogue: 0,0:14:38.88,0:14:40.75,Default,,0,0,0,,UNBELIEVABLE.
+Dialogue: 0,0:14:43.08,0:14:44.11,Default,,0,0,0,,HE'S REPLICATING!
+Dialogue: 0,0:14:48.45,0:14:50.08,Default,,0,0,0,,ONE WAS BAD ENOUGH.
+Dialogue: 0,0:14:50.09,0:14:52.19,Default,,0,0,0,,HOW DO WE\N   FIGHT THEM ALL?
+Dialogue: 0,0:14:52.19,0:14:54.36,Default,,0,0,0,,GUYS, WE HAVE TO USE\N        ALL OF OUR POWERS.
+Dialogue: 0,0:14:54.36,0:14:55.99,Default,,0,0,0,,IT'S THE ONLY WAY.\N                         RIGHT!
+Dialogue: 0,0:14:56.00,0:14:57.47,Default,,0,0,0,,OKAY!\N                       OKAY!
+Dialogue: 0,0:14:57.46,0:14:58.59,Default,,0,0,0,,DO IT, CONNER!
+Dialogue: 0,0:14:58.60,0:15:00.50,Default,,0,0,0,,All: POWER RANGERS!
+Dialogue: 0,0:15:00.50,0:15:03.90,Default,,0,0,0,,Conner: I SUMMON\N      THE POWER OF THE GEM!
+Dialogue: 0,0:15:05.51,0:15:08.84,Default,,0,0,0,,All: DINO GEMS, UNITE!
+Dialogue: 0,0:15:24.09,0:15:25.52,Default,,0,0,0,,Dr. O.: EVERYONE OKAY?
+Dialogue: 0,0:15:25.53,0:15:27.63,Default,,0,0,0,,I FEEL...DIFFERENT.
+Dialogue: 0,0:15:27.63,0:15:30.23,Default,,0,0,0,,YEAH, LIKE NORMAL AGAIN.
+Dialogue: 0,0:15:30.23,0:15:32.06,Default,,0,0,0,,ME TOO.
+Dialogue: 0,0:15:32.07,0:15:33.77,Default,,0,0,0,,IT'S GONE.
+Dialogue: 0,0:15:33.77,0:15:35.24,Default,,0,0,0,,OUR POWERS ARE GONE.
+Dialogue: 0,0:15:35.23,0:15:37.70,Default,,0,0,0,,IT TOOK EVERYTHING THE GEMS HAD\N       TO DESTROY MESOGOG.
+Dialogue: 0,0:15:37.70,0:15:39.27,Default,,0,0,0,,SO THESE ARE JUST...
+Dialogue: 0,0:15:39.27,0:15:40.74,Default,,0,0,0,,ANCIENT ARTIFACTS
+Dialogue: 0,0:15:40.74,0:15:43.21,Default,,0,0,0,,THAT WILL LOOK GREAT\N     IN A MUSEUM.
+Dialogue: 0,0:15:46.25,0:15:49.05,Default,,0,0,0,,HELLO, RANGERS.
+Dialogue: 0,0:15:49.05,0:15:50.72,Default,,0,0,0,,SO YOU KNOW THEN.
+Dialogue: 0,0:15:50.72,0:15:52.62,Default,,0,0,0,,WELL, I KINDA ALREADY KNEW,
+Dialogue: 0,0:15:52.62,0:15:54.62,Default,,0,0,0,,BUT I HAD TO SHOW CASSIDY\N            IN PERSON.
+Dialogue: 0,0:15:54.62,0:15:57.32,Default,,0,0,0,,THIS IS, LIKE,\N        THE GREATEST THING EVER!
+Dialogue: 0,0:15:58.89,0:16:01.79,Default,,0,0,0,,AND WE'VE GOT IT\N                 ALL ON TAPE.
+Dialogue: 0,0:16:01.79,0:16:04.89,Default,,0,0,0,,YOU KNOW, A REPORTER COULD MAKE\N   A WHOLE CAREER OUT OF THIS.
+Dialogue: 0,0:16:04.90,0:16:07.60,Default,,0,0,0,,CASSIDY, DO YOU REALIZE\NWHAT OUR LIVES WILL BE LIKE
+Dialogue: 0,0:16:07.60,0:16:09.83,Default,,0,0,0,,IF THAT TAPE GETS OUT?
+Dialogue: 0,0:16:09.84,0:16:12.71,Default,,0,0,0,,YEAH, I DO. THAT'S WHY\N         I'M GIVING THIS TO YOU.
+Dialogue: 0,0:16:12.71,0:16:15.98,Default,,0,0,0,,WAIT. CASSIDY PASSING UP\N  A SCOOP OF A LIFETIME?
+Dialogue: 0,0:16:15.98,0:16:17.81,Default,,0,0,0,,WHY?
+Dialogue: 0,0:16:17.81,0:16:20.14,Default,,0,0,0,,BECAUSE YOU'RE MY FRIENDS.
+Dialogue: 0,0:16:20.15,0:16:22.98,Default,,0,0,0,,IT WOULDN'T BE RIGHT\N              TO RUIN YOUR LIVES
+Dialogue: 0,0:16:22.98,0:16:25.15,Default,,0,0,0,,JUST TO MAKE MINE BETTER,
+Dialogue: 0,0:16:25.15,0:16:27.22,Default,,0,0,0,,NOT AFTER EVERYTHING\N            YOU'VE DONE FOR US.
+Dialogue: 0,0:16:27.22,0:16:29.32,Default,,0,0,0,,I ALWAYS KNEW THERE WAS A HEART\N DEEP DOWN IN THERE SOMEWHERE.
+Dialogue: 0,0:16:29.32,0:16:31.62,Default,,0,0,0,,YEAH, I JUST NEEDED SOMEONE\N         TO HELP ME FIND IT.
+Dialogue: 0,0:16:31.62,0:16:33.75,Default,,0,0,0,,NOW,\N          IF YOU'LL EXCUSE US...
+Dialogue: 0,0:16:33.76,0:16:36.73,Default,,0,0,0,,YEAH, WE'RE OFF\N     TO THE PROM.
+Dialogue: 0,0:16:39.37,0:16:40.90,Default,,0,0,0,,FINALLY.
+Dialogue: 0,0:16:40.90,0:16:43.14,Default,,0,0,0,,I THOUGHT THOSE TWO WERE\NNEVER GONNA GET TOGETHER.
+Dialogue: 0,0:16:43.14,0:16:44.77,Default,,0,0,0,,AND JUST LIKE THAT...
+Dialogue: 0,0:16:44.77,0:16:47.24,Default,,0,0,0,,LIFE GOES BACK TO NORMAL.
+Dialogue: 0,0:16:47.24,0:16:49.74,Default,,0,0,0,,OUR LIFE MAY BE NORMAL,\N              BUT TRUST ME,
+Dialogue: 0,0:16:49.74,0:16:50.77,Default,,0,0,0,,IT WILL NEVER BE THE SAME.
+Dialogue: 0,0:17:06.33,0:17:08.06,Default,,0,0,0,,ALL RIGHT, YEAH.
+Dialogue: 0,0:17:10.66,0:17:14.63,Default,,0,0,0,,Cassidy: WHOA,\N   THIS IS AMAZING.
+Dialogue: 0,0:17:14.63,0:17:17.00,Default,,0,0,0,,[ DANCE MUSIC PLAYING ]
+Dialogue: 0,0:17:17.00,0:17:18.57,Default,,0,0,0,,DON'T YOU TWO LOOK NICE.
+Dialogue: 0,0:17:18.57,0:17:20.10,Default,,0,0,0,,THANK YOU SO MUCH, HAYLEY.
+Dialogue: 0,0:17:20.11,0:17:21.71,Default,,0,0,0,,AND ON BEHALF\N   OF THE ENTIRE PROM COMMITTEE,
+Dialogue: 0,0:17:21.71,0:17:23.71,Default,,0,0,0,,I JUST WANT TO THANK YOU\N        FOR HELPING OUT TONIGHT.
+Dialogue: 0,0:17:23.71,0:17:26.41,Default,,0,0,0,,THE NEW\N     KINDER, GENTLER CASSIDY.
+Dialogue: 0,0:17:26.41,0:17:28.71,Default,,0,0,0,,SO I HEAR, AND WHAT YOU DID\N      FOR THE RANGERS
+Dialogue: 0,0:17:28.71,0:17:30.74,Default,,0,0,0,,TOOK A LOT OF COURAGE.
+Dialogue: 0,0:17:30.75,0:17:33.52,Default,,0,0,0,,YEAH, WELL, A GOOD REPORTER\N          KNOWS WHEN TO TALK
+Dialogue: 0,0:17:33.52,0:17:36.42,Default,,0,0,0,,AND WHEN TO KEEP A SECRET.
+Dialogue: 0,0:17:36.42,0:17:38.35,Default,,0,0,0,,[ VIDEO GAME\N         SOUND EFFECTS ]
+Dialogue: 0,0:17:41.79,0:17:43.69,Default,,0,0,0,,ETHAN, MY MAN.
+Dialogue: 0,0:17:43.70,0:17:45.60,Default,,0,0,0,,YOU REMEMBER KRISTA?
+Dialogue: 0,0:17:45.60,0:17:47.47,Default,,0,0,0,,WAS SHE ON THE LIST?
+Dialogue: 0,0:17:49.97,0:17:52.14,Default,,0,0,0,,SURE, I REMEMBER.\N           YOU'RE THE TREE GIRL.
+Dialogue: 0,0:17:52.14,0:17:54.27,Default,,0,0,0,,YEAH, I GUESS\N YOU COULD SAY THAT.
+Dialogue: 0,0:17:54.27,0:17:56.70,Default,,0,0,0,,I'M GONNA GET A DRINK.\N   DO YOU WANT SOME?
+Dialogue: 0,0:17:56.71,0:17:58.91,Default,,0,0,0,,Conner: YEAH,\N       THAT WOULD BE GREAT.
+Dialogue: 0,0:17:58.91,0:18:01.04,Default,,0,0,0,,THE TREE GIRL?\N            WHAT'S UP WITH THAT?
+Dialogue: 0,0:18:01.05,0:18:02.85,Default,,0,0,0,,DUDE, IT'S WHAT'S\N ON THE INSIDE THAT COUNTS.
+Dialogue: 0,0:18:02.85,0:18:04.92,Default,,0,0,0,,OUR LITTLE CONNER'S\N                ALL GROWN UP.
+Dialogue: 0,0:18:04.92,0:18:06.92,Default,,0,0,0,,SO, WHAT CHANGED YOUR MIND?
+Dialogue: 0,0:18:06.92,0:18:09.05,Default,,0,0,0,,HAD ALL THE MUTANT FREAKS\N YOU COULD HANDLE FOR ONE YEAR?
+Dialogue: 0,0:18:09.05,0:18:10.78,Default,,0,0,0,,ACTUALLY, I HAD A CHANCE
+Dialogue: 0,0:18:10.79,0:18:13.13,Default,,0,0,0,,TO RETHINK THE WHOLE\N           PROM TRADITION THING.
+Dialogue: 0,0:18:13.13,0:18:15.00,Default,,0,0,0,,HERE YOU GO.\N                      THANK YOU.
+Dialogue: 0,0:18:14.99,0:18:17.26,Default,,0,0,0,,OH, HEY, YOU MUST BE...\N        CONNER.
+Dialogue: 0,0:18:17.26,0:18:19.43,Default,,0,0,0,,ETHAN'S TOLD ME\N                 ALL ABOUT YOU.\NI'M SURE HE HAS.
+Dialogue: 0,0:18:19.43,0:18:22.10,Default,,0,0,0,,WHERE'S YOUR FRIEND KIRA?\N I WANT TO MEET HER, TOO.
+Dialogue: 0,0:18:22.10,0:18:24.73,Default,,0,0,0,,I DON'T KNOW WHERE SHE IS.\N          I HAVEN'T SEEN HER.
+Dialogue: 0,0:18:24.74,0:18:27.51,Default,,0,0,0,,MAYBE SHE'S BLOWING IT OFF.\NSHE SAID SHE DIDN'T HAVE A DATE.
+Dialogue: 0,0:18:27.51,0:18:29.84,Default,,0,0,0,,Trent: HEY, GUYS.
+Dialogue: 0,0:18:29.84,0:18:31.81,Default,,0,0,0,,Ethan: HEY, TRENT.
+Dialogue: 0,0:18:31.81,0:18:34.25,Default,,0,0,0,,SO, TRENT,\N WHAT'S NEXT FOR YOU?
+Dialogue: 0,0:18:34.25,0:18:36.32,Default,,0,0,0,,ACTUALLY,\N             I'M REALLY EXCITED.
+Dialogue: 0,0:18:36.32,0:18:38.45,Default,,0,0,0,,I'M HEADING\N      TO ART SCHOOL IN THE FALL.
+Dialogue: 0,0:18:38.45,0:18:40.58,Default,,0,0,0,,YEAH? YOU OKAY\N  WITH THAT, ANTON?
+Dialogue: 0,0:18:40.59,0:18:42.79,Default,,0,0,0,,COULDN'T BE HAPPIER.\N      HOW ABOUT YOU, TOMMY?
+Dialogue: 0,0:18:42.79,0:18:45.29,Default,,0,0,0,,WHAT'S NEXT FOR THE MAN\N        WHO'S DONE IT ALL?
+Dialogue: 0,0:18:45.29,0:18:46.79,Default,,0,0,0,,I WAS THINKING...
+Dialogue: 0,0:18:46.79,0:18:49.36,Default,,0,0,0,,OF STAYING HERE TEACHING,\N         LIVING THE QUIET LIFE.
+Dialogue: 0,0:18:49.36,0:18:50.86,Default,,0,0,0,,YOU SURE ABOUT THAT?
+Dialogue: 0,0:18:50.86,0:18:52.93,Default,,0,0,0,,I HEAR THE NEW PRINCIPAL'S\N        A REAL HARD-NOSE.
+Dialogue: 0,0:18:52.93,0:18:55.27,Default,,0,0,0,,I THINK\N            SHE'LL BE BRILLIANT.
+Dialogue: 0,0:18:55.27,0:18:58.07,Default,,0,0,0,,I WAS WONDERING\N IF THE NEW PRINCIPAL
+Dialogue: 0,0:18:58.07,0:19:00.37,Default,,0,0,0,,WOULD SAVE A DANCE\N  FOR AN OLD FRIEND.
+Dialogue: 0,0:19:00.37,0:19:02.24,Default,,0,0,0,,I'D BE HONORED.
+Dialogue: 0,0:19:06.25,0:19:07.85,Default,,0,0,0,,I GOTTA GO.
+Dialogue: 0,0:19:07.85,0:19:09.35,Default,,0,0,0,,YOU OUTTA HERE?
+Dialogue: 0,0:19:09.35,0:19:11.52,Default,,0,0,0,,NO, I GOTTA INTRODUCE\N      THE BAND.\N                        OKAY.
+Dialogue: 0,0:19:13.62,0:19:15.62,Default,,0,0,0,,OKAY, GUYS,\N        I JUST WANT TO SAY
+Dialogue: 0,0:19:15.62,0:19:17.62,Default,,0,0,0,,WE'VE HAD\N       AN INTERESTING YEAR.
+Dialogue: 0,0:19:17.62,0:19:19.55,Default,,0,0,0,,WE'VE BEEN THROUGH A LOT,
+Dialogue: 0,0:19:19.56,0:19:21.56,Default,,0,0,0,,MORE THAN ANY SCHOOL\N    SHOULD HAVE TO GO THROUGH.
+Dialogue: 0,0:19:21.56,0:19:23.63,Default,,0,0,0,,BUT WE'VE MADE IT\N         AND WE'RE OKAY.
+Dialogue: 0,0:19:23.63,0:19:25.86,Default,,0,0,0,,THAT'S WHAT'S IMPORTANT,\N    SO LET'S HAVE FUN TONIGHT!
+Dialogue: 0,0:19:25.86,0:19:28.23,Default,,0,0,0,,AND TO HELP US DO THAT,\N          HERE SHE IS...
+Dialogue: 0,0:19:28.23,0:19:31.00,Default,,0,0,0,,KIRA FORD!
+Dialogue: 0,0:19:36.74,0:19:40.28,Default,,0,0,0,,♪ OOH, OOH, OOH, OOH,\N              OOH ♪
+Dialogue: 0,0:19:40.28,0:19:41.61,Default,,0,0,0,,YEAH, KIRA!
+Dialogue: 0,0:19:41.61,0:19:43.81,Default,,0,0,0,,♪ YOU ♪
+Dialogue: 0,0:19:43.82,0:19:46.39,Default,,0,0,0,,♪ GAVE ME SOMETHING\N           MORE THAN ♪
+Dialogue: 0,0:19:46.39,0:19:49.63,Default,,0,0,0,,♪ I EVER THOUGHT BEFORE ♪
+Dialogue: 0,0:19:49.62,0:19:52.99,Default,,0,0,0,,♪ WE COULD BE ♪
+Dialogue: 0,0:19:52.99,0:19:55.19,Default,,0,0,0,,♪ FALLING IN LOVE ♪
+Dialogue: 0,0:19:55.19,0:19:58.96,Default,,0,0,0,,♪ OH, BABY ♪
+Dialogue: 0,0:19:58.96,0:20:03.20,Default,,0,0,0,,♪ I CAN PICTURE YOU AND ME ♪
+Dialogue: 0,0:20:03.20,0:20:07.04,Default,,0,0,0,,♪ MORE THAN COMING CLOSER ♪
+Dialogue: 0,0:20:07.04,0:20:09.27,Default,,0,0,0,,♪ JUST A LITTLE MORE TIME ♪
+Dialogue: 0,0:20:09.28,0:20:11.45,Default,,0,0,0,,♪ AND JUST A LITTLE LESS\N            THINKING ♪
+Dialogue: 0,0:20:11.44,0:20:15.34,Default,,0,0,0,,♪ JUST A LITTLE MORE TIME\N       IS ALL THAT I NEED ♪
+Dialogue: 0,0:20:15.35,0:20:17.55,Default,,0,0,0,,♪ JUST A LITTLE BELIEVIN' ♪
+Dialogue: 0,0:20:17.55,0:20:19.55,Default,,0,0,0,,♪ JUST A LITTLE MORE BREATHIN' ♪
+Dialogue: 0,0:20:19.55,0:20:23.89,Default,,0,0,0,,♪ LET'S GIVE IT TIME ♪
+Dialogue: 0,0:20:23.89,0:20:28.13,Default,,0,0,0,,♪ OOH, OOH, OOH, OOH,\N              OOH ♪
+Dialogue: 0,0:20:35.53,0:20:38.20,Default,,0,0,0,,YEAH!\N        YEAH!
